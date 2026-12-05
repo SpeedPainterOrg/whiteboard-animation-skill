@@ -1,0 +1,18 @@
+{
+  "name": "speedpainter-whiteboard-animation",
+  "displayName": "SpeedPainter Whiteboard Animation",
+  "version": "1.0.0",
+  "description": "Turn scripts, teaching topics, or marketing briefs into hand-drawn narrated whiteboard animation videos with burned subtitles via SpeedPainter MCP.",
+  "author": {
+    "name": "SpeedPainter",
+    "url": "https://www.speedpainter.org"
+  },
+  "homepage": "https://www.speedpainter.org",
+  "repository": "https://github.com/SpeedPainterOrg/whiteboard-animation-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Create a 60-second hand-drawn whiteboard animation explaining how OAuth 2.1 PKCE works",
+    "Turn this product pitch into a 45-second 9:16 vertical whiteboard animation with burned subtitles",
+    "Check my SpeedPainter whiteboard animation render progress and return the MP4 download link"
+  ]
+}
