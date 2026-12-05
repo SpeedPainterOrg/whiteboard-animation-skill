@@ -1,6 +1,6 @@
 {
   "name": "speedpainter-whiteboard-animation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn scripts, teaching topics, or marketing briefs into hand-drawn narrated whiteboard animation videos with burned subtitles via SpeedPainter MCP.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {

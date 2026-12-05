@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "speedpainter-whiteboard-animation": {
+    "api": {
       "serverUrl": "https://api.speedpainter.org/mcp"
     }
   }
